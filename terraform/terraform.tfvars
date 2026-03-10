@@ -4,6 +4,6 @@
 project_name = "pet-project"
 location     = "northeurope"
 environment  = "dev"
-github_owner = "Pe4enka01" # ← replace this
+github_owner = "pe4enka01" # ← replace this
 image_name   = "pet-project-app"
 image_tag    = "latest"
